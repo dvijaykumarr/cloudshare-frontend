@@ -5,6 +5,7 @@ import PricingSection from "../components/Landing/PricingSection";
 import Testimonials from "../components/Landing/Testimonials";
 import CTASection from "../components/Landing/CTASection";
 import Footer from "../components/Landing/Footer";
+import { features, pricingPlans } from "../data";
 
 
 
@@ -17,10 +18,10 @@ const Landing =()=>{
         
 
         {/* Features Section*/}
-        <FeaturesSection />
+        <FeaturesSection features={features} />
 
         {/* Pricing Section*/}
-        <PricingSection />
+        <PricingSection pricingPlans={pricingPlans}/>
 
         {/* Testimonials Section*/}
         <Testimonials />
