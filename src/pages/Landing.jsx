@@ -10,7 +10,7 @@ import Footer from "../components/Landing/Footer";
 
 const Landing =()=>{
     return(
-        <div className="landing-page bg-gradient-to-b from-gray-50 to-gray-100">
+        <div className="landing-page ">
 
         {/* Hero Section*/}
         <HeroSection />

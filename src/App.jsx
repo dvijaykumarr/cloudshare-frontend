@@ -5,6 +5,8 @@ import { Upload } from "lucide-react";
 import MyFiles from "./pages/MyFiles";
 import Subscription from "./pages/Subsciption";
 import Transactions from "./pages/Transactions";
+import "./index.css";
+
 
 const App = () =>{
   return (
