@@ -86,15 +86,15 @@ export const pricingPlans = [
 
 export const testimonials = [
     {
-        name: "Sarah Johnson",
+        name: "Mahesh Bob",
         role: "Marketing Director",
         company: "CreativeMinds Inc.",
-        image: "https://randomuser.me/api/portraits/women/32.jpg",
+        image: "https://randomuser.me/api/portraits/men/32.jpg",
         quote: "CloudShare has transformed how our team collaborates on creative assets. The secure sharing and intuitive interface have made file management a breeze.",
         rating: 5
     },
     {
-        name: "Michael Chen",
+        name: "N Tarak Ram",
         role: "Freelance Designer",
         company: "Self-employed",
         image: "https://randomuser.me/api/portraits/men/46.jpg",
@@ -102,7 +102,7 @@ export const testimonials = [
         rating: 5
     },
     {
-        name: "Priya Sharma",
+        name: "Alice Johnson",
         role: "Project Manager",
         company: "TechSolutions Ltd.",
         image: "https://randomuser.me/api/portraits/women/65.jpg",
