@@ -1,7 +1,15 @@
+import DashboardLayout from "../layout/DashboardLayout";
+
+
 const Upload = () => {
     return(
         <div>
-            Upload
+            <DashboardLayout activeMenu="Upload">
+                <div>
+                    Upload
+                </div>
+
+            </DashboardLayout>
         </div>
     )
 }   

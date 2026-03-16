@@ -4,6 +4,7 @@ import Dashboard from "./pages/Dashboard";
 import MyFiles from "./pages/MyFiles";
 import Subscription from "./pages/Subsciption";
 import Transactions from "./pages/Transactions";
+import Upload from "./pages/Upload";
 import "./index.css";
 import { RedirectToSignIn, SignedIn, SignedOut } from "@clerk/clerk-react";
 
@@ -20,7 +21,7 @@ const App = () => {
         } />
         <Route path="/upload" element={
           <>
-            <SignedIn><Dashboard /></SignedIn>
+            <SignedIn><Upload /></SignedIn>
             <SignedOut><RedirectToSignIn /></SignedOut>
           </>
         } />
